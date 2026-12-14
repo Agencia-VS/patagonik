@@ -11,6 +11,7 @@ const t = useTranslations(locale);
 const headerWhatsappUrl = whatsappUrl(WHATSAPP_INTRO[locale]);
 
 import { homePath, routePath } from '@/i18n/routes';
+import BrandLogo from '@/components/design/BrandLogo.astro';
 
 /* Orden jerárquico: primero navegar, luego conocer, y convertir al final.
    Los anclas apuntan a la portada para que también funcionen desde /faq. */
@@ -38,7 +39,8 @@ const LANGUAGES: { code: Locale; label: string }[] = [
         <span data-bar2="" aria-hidden="true" style="display: block; width: 22px; height: 1px; background: currentColor; transition: transform .5s cubic-bezier(.19,1,.22,1), opacity .3s ease;"></span>
       </button>
       <a href={home} data-route-link="" data-route-path={home} data-hdr-logo="" aria-label="PatagoniK" style="display:flex; align-items:center; width:clamp(112px,20vw,150px); height:42px; color:inherit; opacity:0; pointer-events:none;">
-        <img src="/images/patagonik-logo-principal.svg" alt="PatagoniK" style="display:block; width:100%; height:100%; object-fit:contain; object-position:left center;" />
+        <BrandLogo variant="cream" alt="" style="display:block; width:100%; height:100%; object-fit:contain; object-position:left center;" />
+        <BrandLogo variant="green" alt="" style="display:block; width:100%; height:100%; object-fit:contain; object-position:left center;" />
       </a>
     </div>
 
