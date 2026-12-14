@@ -93,14 +93,13 @@ video[data-pk-media-fit] {
 }
 
 .pk-hero-brand {
-  font-family: var(--pk-serif) !important;
-  font-size: clamp(26px, 5vw, 50px) !important;
-  line-height: 1 !important;
-  letter-spacing: 0.22em !important;
-  font-weight: 400 !important;
-  color: var(--pk-cream) !important;
-  opacity: 0.88;
-  text-shadow: 0 4px 40px rgba(12, 16, 20, 0.38);
+  display: block;
+  width: clamp(220px, 38vw, 460px);
+  max-width: calc(100vw - 48px);
+  height: auto;
+  object-fit: contain;
+  opacity: 0.96;
+  filter: drop-shadow(0 4px 24px rgba(12, 16, 20, 0.38));
 }
 
 .pk-hero-slogan {
@@ -182,6 +181,12 @@ video[data-pk-media-fit] {
 [data-hdr] {
   min-height: 68px;
 }
+
+/* El logo cambia a verde cuando el navbar cruza a una sección clara. */
+[data-hdr] [data-logo-variant="cream"] { display: block !important; }
+[data-hdr] [data-logo-variant="green"] { display: none !important; }
+[data-hdr][data-theme="light"] [data-logo-variant="cream"] { display: none !important; }
+[data-hdr][data-theme="light"] [data-logo-variant="green"] { display: block !important; }
 
 [data-langmenu] {
   overflow: hidden;
@@ -596,8 +601,8 @@ footer#contacto a {
   }
 
   .pk-hero-brand {
-    font-size: clamp(24px, 8vw, 36px) !important;
-    letter-spacing: 0.18em !important;
+    width: min(82vw, 360px);
+    max-width: calc(100vw - 40px);
   }
 
   .pk-hero-slogan {

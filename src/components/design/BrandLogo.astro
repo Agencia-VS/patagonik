@@ -1,0 +1,12 @@
+---
+interface Props {
+  variant?: 'cream' | 'green';
+  alt?: string;
+  class?: string;
+  style?: string;
+  fetchpriority?: 'high' | 'low' | 'auto';
+}
+const { variant = 'cream', alt = 'PatagoniK', class: className, style, fetchpriority = 'auto' } = Astro.props;
+const src = variant === 'green' ? '/images/patagonik-logo-verde.svg' : '/images/patagonik-logo-principal.svg';
+---
+<img src={src} alt={alt} class={className} style={style} width={variant === 'green' ? 1852 : 1548} height={variant === 'green' ? 772 : 641} fetchpriority={fetchpriority} data-logo-variant={variant} />
