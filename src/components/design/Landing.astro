@@ -4,6 +4,7 @@ import { useTranslations, WHATSAPP_INTRO, whatsappUrl } from '@/i18n';
 import { experiencePath, routePath } from '@/i18n/routes';
 import StorageImage from '@/components/media/StorageImage.astro';
 import StorageVideo from '@/components/media/StorageVideo.astro';
+import BrandLogo from '@/components/design/BrandLogo.astro';
 import type { LandingAssetMap } from '@/lib/media/types';
 import type { ExperienceRecord } from '@/lib/experiences/catalog';
 
@@ -69,7 +70,7 @@ const heroWhatsappUrl = whatsappUrl(WHATSAPP_INTRO[locale]);
 
         <div data-center-logo="" style="position: absolute; z-index: 4; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none;">
           <div class="pk-hero-copy" style="animation: logoIn 1.6s .3s both;">
-            <img class="pk-hero-brand" src="/images/patagonik-logo-principal.svg" alt="PatagoniK" width="1548" height="641" fetchpriority="high" />
+            <BrandLogo variant="cream" class="pk-hero-brand" fetchpriority="high" />
             <h1 class="pk-hero-slogan" data-t="hero.slogan">{t('hero.slogan')}</h1>
             <div class="pk-hero-actions">
               <a class="pk-hero-primary" data-wa="" data-btn="" href={heroWhatsappUrl} target="_blank" rel="noopener">
