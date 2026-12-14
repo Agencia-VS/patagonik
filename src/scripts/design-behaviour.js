@@ -789,6 +789,7 @@ class PatagonikUI {
         }
       }
       this.lastTheme = theme;
+      hdr.dataset.theme = theme;
       const onDark = theme === 'dark';
       hdr.style.color = onDark ? '#F5F2EC' : '#2B2B2B';
       const scrolled = window.scrollY > 40 && !this.menuOpen;
