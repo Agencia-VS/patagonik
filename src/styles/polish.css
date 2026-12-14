@@ -182,6 +182,12 @@ video[data-pk-media-fit] {
   min-height: 68px;
 }
 
+/* El logo cambia a verde cuando el navbar cruza a una sección clara. */
+[data-hdr] [data-logo-variant="cream"] { display: block !important; }
+[data-hdr] [data-logo-variant="green"] { display: none !important; }
+[data-hdr][data-theme="light"] [data-logo-variant="cream"] { display: none !important; }
+[data-hdr][data-theme="light"] [data-logo-variant="green"] { display: block !important; }
+
 [data-langmenu] {
   overflow: hidden;
   border-radius: var(--pk-radius-sm) !important;
